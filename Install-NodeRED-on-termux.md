@@ -6,24 +6,24 @@
 
 `sshd`
 
-`from PC: ssh -p 8022 x.x.x.x`
+`from PC: `ssh -p 8022 x.x.x.x``
 
-`pkg install nodejs-lts build-essential binutils-is-llvm python`
+``pkg install nodejs-lts build-essential binutils-is-llvm python``
 
-`npm i -g --unsafe-perm node-red`
+``npm i -g --unsafe-perm node-red``
 
-`termux-fix-shebang $(which node-red)`
+``termux-fix-shebang $(which node-red)``
+# Mosquitto
+from HOME: `nano .mosquitto.conf`
 
-from HOME: nano .mosquitto.conf
+`listener 1883 allow_anonymous true`
+# Boot
+`cd .termux`
 
-listener 1883 allow_anonymous true
+`mkdir boot`
 
-cd .termux
+`cd boot`
 
-mkdir boot
+`nano start.sh`
 
-cd boot
-
-nano start.sh
-
-#!/data/data/com.termux/files/usr/bin/sh termux-wake-lock sshd & mosquitto -c /data/data/com.termux/files/home/.mosquitto.conf & node-red
+`#!/data/data/com.termux/files/usr/bin/sh termux-wake-lock sshd & mosquitto -c /data/data/com.termux/files/home/.mosquitto.conf & node-red`
