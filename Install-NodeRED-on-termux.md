@@ -6,7 +6,7 @@
 
 `sshd`
 
-`from PC: `ssh -p 8022 x.x.x.x``
+from PC: `ssh -p 8022 x.x.x.x``
 
 ``pkg install nodejs-lts build-essential binutils-is-llvm python``
 
