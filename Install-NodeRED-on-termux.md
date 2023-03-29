@@ -6,7 +6,7 @@
 
 `sshd`
 
-from PC: ``ssh -p 8022 x.x.x.x``
+From PC: ``ssh -p 8022 x.x.x.x``
 
 ``pkg install nodejs-lts build-essential binutils-is-llvm python``
 
@@ -14,7 +14,7 @@ from PC: ``ssh -p 8022 x.x.x.x``
 
 ``termux-fix-shebang $(which node-red)``
 # Mosquitto
-from HOME: `nano .mosquitto.conf`
+From HOME: `nano .mosquitto.conf`
 
 `listener 1883 allow_anonymous true`
 # Boot
