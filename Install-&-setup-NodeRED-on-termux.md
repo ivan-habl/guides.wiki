@@ -1,8 +1,11 @@
 # NodeRED
-```pkg update && pkg upgrade - y
 ```
-```pkg install openssh
-```passwd```
+pkg update && pkg upgrade - y
+```
+```
+pkg install openssh
+```
+passwd```
 
 
 sshd
