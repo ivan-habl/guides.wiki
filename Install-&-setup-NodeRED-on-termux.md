@@ -5,17 +5,20 @@ pkg update && pkg upgrade - y
 ```
 pkg install openssh
 ```
-passwd```
-
-
+passwd
+```
+```
 sshd
-
-From PC: ssh -p 8022 x.x.x.x
-
+```
+From PC: 
+```
+ssh -p 8022 x.x.x.x
+```
+```
 pkg install nodejs-lts build-essential binutils-is-llvm python
-
+```
 npm i -g --unsafe-perm node-red
-
+```
 termux-fix-shebang $(which node-red)
 # Mosquitto
 From HOME: nano .mosquitto.conf
