@@ -24,7 +24,7 @@ npm i -g --unsafe-perm node-red
 ```
 termux-fix-shebang $(which node-red)
 ```
-# Mosquitto
+## Mosquitto
 From HOME: 
 ```
 nano .mosquitto.conf
@@ -32,7 +32,7 @@ nano .mosquitto.conf
 ```
 listener 1883 allow_anonymous true
 ```
-# Boot
+## Boot
 ```
 cd .termux
 mkdir boot
