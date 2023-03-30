@@ -8,6 +8,7 @@ pkg install openssh
 ```
 passwd
 ```
+```
 sshd
 ```
 From PC: 
